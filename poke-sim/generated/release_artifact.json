@@ -4,7 +4,7 @@
   "release_manifest": "release_manifest.js",
   "bundle_name": "pokemon-champion-2026.html",
   "pages_path": "poke-sim/pokemon-champion-2026.html",
-  "bundle_sha256": "29afbbdc9bcc1b6ff2bf6ae547dfb4979e966fe7565fdc9635a10af90a0e4fcc",
+  "bundle_sha256": "28935f36e97e3a1458f5bc6337896c5198e24f8da3f0beb00887c2447a84effa",
   "bundle_bytes": 11526396,
   "hash_scope": "sha256 of committed poke-sim/pokemon-champion-2026.html bytes",
   "external_assets": {
